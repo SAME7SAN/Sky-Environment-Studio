@@ -57,9 +57,7 @@ Arabic
 
 معلومات اكثر
 
-![Sky-Environment-Studio
-](https://youtu.be/BpTf0kNWWOE)
-.
+https://youtu.be/BpTf0kNWWOE
 
 ![Sky-Environment-Studio
 ](https://github.com/SAME7SAN/Sky-Environment-Studio/blob/main/Four%20seasons%20sky%20maker%20app%20v3.jpg)
